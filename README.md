@@ -3,7 +3,7 @@
 [![CI](https://github.com/embedded-pro/cortex-memory-budget/actions/workflows/ci.yml/badge.svg)](https://github.com/embedded-pro/cortex-memory-budget/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/cortex-memory-budget.svg)](https://pypi.org/project/cortex-memory-budget/)
 [![Python](https://img.shields.io/pypi/pyversions/cortex-memory-budget.svg)](https://pypi.org/project/cortex-memory-budget/)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-Non--Commercial-orange.svg)](LICENSE)
 
 > Static flash/RAM footprint analysis for ARM Cortex-M binaries —
 > **CI-friendly, framework-agnostic, zero runtime dependencies**.
@@ -159,4 +159,4 @@ Estimates are intended as a **CI guardrail** for the static link image.
 
 ## 📄 License
 
-Apache-2.0 — see [LICENSE](LICENSE).
+cortex-memory-budget Non-Commercial License: commercial use needs written permission from the owner. See [LICENSE](LICENSE).
